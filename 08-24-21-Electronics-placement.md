@@ -2,7 +2,7 @@ Today I began considering how the main three electronics components (beyond the 
 
 I tried various orientations of the LiPo Battery, the battery booster board, and the Pixelblaze and unfortunately couldn't get them to all fit in any configuration. As I was talking with Sarena about the problem, we came to the idea to build a structure kind of like a bunk bed or a simple bench that the Battery could sit underneath that would also provide a platform for mounting the LiPo battery booster on top of it. After several experiments and adjustments, I came up with a configuration that fit the battery as snuggly up to one of the walls of the Lamp shell front as possible and still gave barely enough room for the Pixelblaze next to it (which goes almost right up to the opposite side)
 
-[Electronics placement](
+![Electronics Placement](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_front_electronics.png)
 
 
 
