@@ -12,5 +12,4 @@ After working talking through options for heat set hardware I decided to use the
 I modeled a set of circles on the lip of the Lamp front shell and extended them down to the surface and then extruded holes all the way through to make room for the heat set inserts. For these inserts, I decided to use the larger 4-40 size screw which required .157" holes (Thanks Glenn) Then, I projected the sketch used to make these standoffs onto the opposite part, the Lamp shell back. For these, I extruded the   standoffs up beyond the end of the curved part and then created an extrude cut beyond the surface of the standoff in order to clean up the edge of the lamp shell back. Finally, I added counter bore holes to allow the head of the screw to drop in below the surface of the standoff.
 
 ![Section view of Heat Set holes and Standoffs](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_standoff_section_view.png)
-
 ![Lamp Standoffs](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_standoffs.png)
