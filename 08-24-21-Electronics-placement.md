@@ -5,9 +5,9 @@ I tried various orientations of the LiPo Battery, the battery booster board, and
 
 ![Electronics Placement](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_front_electronics.png)
 
-####Adding holes for Heat Set for mounting Lipo Booster and Pixelblaze
+#### Holes for Heat Set for mounting Lipo Booster and Pixelblaze
 After working talking through options for heat set hardware I decided to use the smaller 2-56 size screws to mount the LiPo battery booster to the bunk bed platform and the Pixelblaze to the back of the Lamp shell front piece. The size for the holes is .123". 
 
-####Adding standoffs for attaching the Lamp Shell Front and Back pieces together
+#### Adding standoffs for attaching the Lamp Shell Front and Back pieces together
 ![Section view of Heat Set holes and Standoffs](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_standoff_section_view.png)
 ![Lamp Standoffs](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_standoffs.png)
