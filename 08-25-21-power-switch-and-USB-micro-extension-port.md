@@ -2,7 +2,7 @@ Today was a lot of experimentation trying to fit a larger and nicer power switch
 
 Also created the [Block Diagram](https://github.com/jeffellenbogen/BikeLight/blob/main/Block%20Diagram.md) for the electronics components using a web-based tool called [drawio](https://app.diagrams.net/)
 
-[Lamp back shell Micro-USB port](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_usb.png)
+![Lamp back shell Micro-USB port](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_usb.png)
 ![Lamp back shell Power Switch](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_power.png)
 ![Lamp back shell inside](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_inside.png)
 ![Lamp back shell transparent - 1](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_transparent1.png)
