@@ -2,3 +2,6 @@ Today was a lot of experimentation trying to fit a larger and nicer power switch
 
 ![Lamp back shell Micro-USB port](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_usb.png)
 ![Lamp back shell Power Switch](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_power.png)
+![Lamp back shell inside](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_inside.png)
+![Lamp back shell transparent - 1](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_transparent1.png)
+![Lamp back shell transparent - 2](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Lamp_shell_back_transparent2.png)
