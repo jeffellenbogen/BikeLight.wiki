@@ -7,8 +7,8 @@ After reviewing the hookup guide several times, I found a few clues to help unra
 
 "The charger IC is making decisions based on the battery voltage and output load, and can be tricked into an invalid mode. Follow these rules to get a reliable charge:
 
-Turn on the battery switch before connecting the charger.
-Consume no more than 20mA from the output terminals during charging."
+* Turn on the battery switch before connecting the charger.
+* Consume no more than 20mA from the output terminals during charging."
 
 ### Here's the problem
 If the charge board switch is set to ON then the PixelBlaze AND LEDs will draw power and the battery will never charge fully and it certainly draws more than 20 mA.
