@@ -11,9 +11,10 @@ After reviewing the hookup guide several times, I found a few clues to help unra
 * Consume no more than 20mA from the output terminals during charging."
 
 ### Here's the problem
-If the charger/booster board switch is set to ON, then the PixelBlaze AND LEDs will draw power and the battery will never charge fully and it certainly draws more than 20 mA. Up until now, I had always had the charger board switch set to off so the projects wasn't powered (made sense to me), but apparently that won't allow the battery to charge. After further review of the hookup guide, I found another section that talks about the EN (Enable) pin,
+If the charger/booster board switch is set to ON, then the PixelBlaze AND LEDs will draw power and the battery will never charge fully and it certainly draws more than 20 mA. Up until now, I had always had the charger board switch set to off so the projects wasn't powered (made sense to me), but apparently that won't allow the battery to charge. After further review of the hookup guide, I found another section that talks about the EN (Enable) pin.
 
-### The enable pin can be used to control whether power is coming OUT of the charger/booster into the project. This pin is set to enable by default which is why my project draws power when the On/Off switch is ON and it is charging (or not really charging :)). It seems that there are two options...
+### Enable Pin
+The enable pin can be used to control whether power is coming OUT of the charger/booster into the project. This pin is set to enable by default which is why my project draws power when the On/Off switch is ON and it is charging (or not really charging :)). It seems that there are two options...
 
 "To disable, it can be connected to the neighboring ground pin. The pin consumes very little current so a light duty switch (like the mountable slide switch) can be used."
 
