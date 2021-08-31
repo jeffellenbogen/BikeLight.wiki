@@ -1,5 +1,6 @@
 Welcome to the BikeLight wiki!
 
+* [08-31-21 First 3D print assembly... It's Alivd!](https://github.com/jeffellenbogen/BikeLight/wiki/08-31-21---First-3D-print-assembly...-It's-Alive!)
 * [08-27-21 3D 3D printing and charging problem](https://github.com/jeffellenbogen/BikeLight/wiki/08-27-21---3D-printing-and-charging-problem)
 * [08-25-21 3D modeling Power Switch + USB-micro extension port and creating Block Diagram](https://github.com/jeffellenbogen/BikeLight/wiki/08-25-21-3D-modeling-power-switch---USB-micro-extension-port-and-creating-Block-Diagram)
 * [08-24-21 Electronics placement](https://github.com/jeffellenbogen/BikeLight/wiki/08-24-21-Electronics-placement)
