@@ -4,7 +4,8 @@ The 3D printed shell parts came out of the bath yesterday and they look great. O
 ### Heat set design 
 The heat set worked great for mounting the small electronics parts inside the lamp shell. For the larger heat set used to hold the two shell pieces together, the plastic was slightly displaced in the process of using the soldering iron to install the inserts. This make the two shell pieces fit together with more imperfection. If I design an area of gap / tolerance on the back shell, the parts will likely fit more snugly next time.
 
-Heat set caused issues with mating the two shell parts. How to fix?
-Electronics fit is very tight. Had to shorten USB micro extension, might use Barrel jack instead and solder to board instead of using USB micro port on LiPo charger.
-Battery moves around a little too much.
-Connecting the switch to enable pin and ground worked! Took some experimentation with which part of the switch to connect to get desired effect. Needed to connect to both sides of the switch and not the common ground.
+### Limited space inside
+Actually installing and connecting all of the electronics was a detailed process that went generally very well. The electronics fit is very tight. I had to shorten USB micro extension cable in order to have it not interfere with the leads on the toggle switch. Shortening the cable helped, but it still was interfering with the charger board when the two pieces were put together. A few solutions might be to use Barrel jack  terminal instead of the USB micro extension and then solder it directly to the charging board instead of using USB micro port. I am not sure how much space that will save, but I will try it out in Onshape in version 3. The other idea I have to consider is slightly increasing the volume instead the shell pieces to give more room. I also noticed the LiPo battery moves around a little too much once it is all closed up and  I could reduce the size of the battery bunk bed a little to make it a bit more snug. I could also use a tiny bit of hot glue to hold it in place but not permanently install the battery in case it needs to be replace in the future.
+
+### Charging problem solved!
+Connecting the switch to enable pin and ground worked! It took some experimentation to determine which part of the switch to connect to the Enable Pin and Ground on the charger board to get desired effect. I needed to connect to both sides of the switch and not the common ground.
