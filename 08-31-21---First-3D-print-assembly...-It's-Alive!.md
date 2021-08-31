@@ -16,4 +16,5 @@ Actually installing and connecting all of the electronics was a detailed process
 ### Charging problem solved!
 Connecting the switch to enable pin and ground worked! It took some experimentation to determine which part of the switch to connect to the Enable Pin and Ground on the charger board to get desired effect. I needed to connect to both sides of the on/off/on toggle switch rather than one side and the common ground. It makes sense now, because the Enable pin is on by default and connecting it to Ground turns it off. By connecting to both sides of the on/off/on switch, the circuit will be closed by default when switched off thus connecting ground and the enable pin and disabling power output. Toggling to either of the two on positions opens the circuit thus breaking the connection between the enable pin and ground which enables power output. It took a variety of attempts before I got it to work right and to figure out what was going on.
 
+![Video of first prototype in action](https://github.com/jeffellenbogen/BikeLight/blob/main/images/light_up_video1.MOV)
 
