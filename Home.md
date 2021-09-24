@@ -1,6 +1,6 @@
 Welcome to the BikeLight wiki!
 
-https://github.com/jeffellenbogen/BikeLight/wiki/09-23-21-Model-the-mounting-features
+
 
 * [09-23-21 Model the mounting features](https://github.com/jeffellenbogen/BikeLight/wiki/09-23-21-Model-the-mounting-features)
 * [08-31-21 First 3D print assembly... It's Alive!](https://github.com/jeffellenbogen/BikeLight/wiki/08-31-21---First-3D-print-assembly...-It's-Alive!)
