@@ -3,3 +3,6 @@ Finally getting back to this projects after almost a month of working on other t
 My plan is to use M4 socket screws and heat sets to pull the two sides together and attach the whole lamp onto the handlebars.
 
 ![Back Shell with mounting features](https://github.com/jeffellenbogen/BikeLight/blob/main/images/back_shell_mounting.png)
+![Whole assembly](https://github.com/jeffellenbogen/BikeLight/blob/main/images/assembly.png)
+![Mounting bracket](https://github.com/jeffellenbogen/BikeLight/blob/main/images/mounting_bracket.png)
+![On the handlebars](https://github.com/jeffellenbogen/BikeLight/blob/main/images/handlebars.png)
