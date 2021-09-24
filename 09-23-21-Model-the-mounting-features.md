@@ -1,0 +1,4 @@
+Finally getting back to this projects after almost a month of working on other things. I had previously measured and made my best attempt at modeling the handlebars so I would have a fairly accurate surface to model the mounting features onto the back of the lamp shell as well as making a mounting bracket to attach from the other side of the handlebars. 
+
+My plan is to use M4 socket screws and heat sets to pull the two sides together and attach the whole lamp onto the handlebars.
+
