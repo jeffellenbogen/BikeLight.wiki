@@ -6,3 +6,5 @@ My plan is to use M4 socket screws and heat sets to pull the two sides together 
 ![Whole assembly](https://github.com/jeffellenbogen/BikeLight/blob/main/images/assembly.png)
 ![Mounting bracket](https://github.com/jeffellenbogen/BikeLight/blob/main/images/mounting_bracket.png)
 ![On the handlebars](https://github.com/jeffellenbogen/BikeLight/blob/main/images/handlebars.png)
+
+Next step is to confirm measurements of the heat sets, socket screws, and dimensions of the handlebars to make sure things look good before printing!
