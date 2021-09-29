@@ -4,7 +4,7 @@ Version 4 of the 3D model for the bike light has successfully printed! The heat 
 The light mounts really nicely on the handlebars. The change to the back bracket so that it is connected beneath the handlebars, rather than on the back was a good choice. This feature has the benefit of keeping the whole light from rotating on the handlebars.
 
 ![Mounted_front_2](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_front_2.JPG)
+![Mounted_side](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_side.JPG)
 ![Mounted_front](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_front.JPG)
 ![Mounted_back](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_back.JPG)
-![Mounted_side](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_side.JPG)
 ![Mounted_underneath](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_underneath.JPG)
