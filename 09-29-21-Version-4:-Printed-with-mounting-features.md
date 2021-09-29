@@ -8,3 +8,9 @@ The light mounts really nicely on the handlebars. The change to the back bracket
 ![Mounted_front](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_front.JPG)
 ![Mounted_back](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_back.JPG)
 ![Mounted_underneath](https://github.com/jeffellenbogen/BikeLight/blob/main/images/Mounted_underneath.JPG)
+
+### Moving Electronics
+The next step was to remove the electronics from the earlier version and move everything into the new 3D printed model. That is where new and exciting challenges camp up. 
+* Challenge 1: Switching the power supply - This required unsoldering the micro-usb wires from the charger/booster board and unfortunately when the new wires from the barrel jack terminal were soldered on.... it didn't work! :( After test connectivity on a variety of wires and places on the charging board, it was clear something was damaged in the unsoldering/resoldering process. I had a short (or two). I ended up swapping in a new charging board and it fixed the short!
+* Challenge 2: Power switch wiring - 
+
