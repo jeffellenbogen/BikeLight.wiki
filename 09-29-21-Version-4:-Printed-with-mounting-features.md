@@ -1,0 +1,1 @@
+Version 4 of the 3D model for the bike light has successfully printed! The heat sets for the 4 mm socket screws worked great and the enclosure fits really nicely. The new barrel jack terminal works well and was a good replacement for the micro-USB connector from the previous version.
