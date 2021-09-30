@@ -18,8 +18,11 @@ The next step was to remove the electronics from the earlier version and move ev
 ![Electronics v4 Assembly 1](https://github.com/jeffellenbogen/BikeLight/blob/main/images/electronics-v4-assembly-1b.JPG)
 ![Electronics v4 Assembly 2](https://github.com/jeffellenbogen/BikeLight/blob/main/images/electronics-v4-assembly-2.JPG)
 
-It turns out that isn't true on a normally working On/Off/On switch. The best way I could get things working on this switch was to wire one of the two on sides of the switch and the common ground to the charging board, connecting ground and the enable pin. Unfortunately, this mean that one position of the switch functions as "Off", the middle position which should be off is actually "On" and the other on position is also "On". So the switch works in terms of turning on and off the project, but isn't perfect.
-* Challenge 3: Inconsistent Wifi Pairing on Pixelblaze
-* Challenge 4: Overheating 
-* Challenge 5: Broken Fibonacci 64 LED PCB 
+It turns out that isn't true on a normally working On/Off/On switch. The best way I could get things working on this switch was to wire one of the two on sides of the switch and the common ground to the charging board, connecting ground and the enable pin. Unfortunately, this mean that one position of the switch functions as "Off", the middle position which should be off is actually "On" and the other on position is also "On". So the switch works in terms of turning on and off the project, but isn't perfect. If I make another version, I plan to use a simple on/off toggle to make the switch work more intuitively. 
+
+* Challenge 3: Inconsistent Wifi Pairing on Pixelblaze - For some reason, after moving everything to the new 3D printed enclosure, the Pixelblaze is performing inconsistently. I was seeing it drop the AP - client mode connection regularly. I had to put it back into setup mode several times and had to power it off to get it to pair again. I opened up the lamp to check things out and found it was quite hot, particularly the LiPo battery...
+
+* Challenge 4: Overheating - I am not sure why the battery was getting so hot. I am thinking this may be related to the inconsistent connectivity. One theory is that I was pulling too much current on the 64 LEDs. I increase the setting on the Pixelblaze to 100% brightness and had only previously used 50% brightness. I am going to try running it at 50% brightness to see if the overheating and poor connectivity improve.
+
+* Challenge 5: Broken Fibonacci 64 LED PCB - When I took the enclosure apart to figure out the overheating problem, I unfortunately noticed the wiring was loose on the Fibonacci LED board and when I tried to fix the wires, they broke off at the header pins. Things got worse after that. I tried to remove the old solder pins and remove enough solder to add new pins, but I damaged the board in the process and it is no longer functional. I temporarily put in a small LED ring with 16 LEDs for testing and will have to wait for a new 64 LED board to arrive next week. Then I can test the full array of LEDs at 50% brightness and see if the other issue resolve.
 
