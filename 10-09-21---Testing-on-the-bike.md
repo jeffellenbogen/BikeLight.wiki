@@ -1,8 +1,8 @@
 ### It's on... the bike!
 Here's how it looks mounted on the bike
 
-![On the Bike1](https://github.com/jeffellenbogen/BikeLight/blob/main/images/OntheBike1.JPG)
-![On the Bike2](https://github.com/jeffellenbogen/BikeLight/blob/main/images/OntheBike2.JPG)
+![On the Bike1](https://github.com/jeffellenbogen/BikeLight/blob/main/images/OntheBike1a.JPG)
+![On the Bike2](https://github.com/jeffellenbogen/BikeLight/blob/main/images/OntheBike2a.JPG)
 
 ### Reflections and next steps
 Takes too long to mount and take off handlebars
